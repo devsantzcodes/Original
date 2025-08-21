@@ -1,14 +1,20 @@
-let contador = 0;
+const simBtn = document.getElementById("sim");
+const naoBtn = document.getElementById("nao");
+const feedback = document.getElementById("feedback");
 
-document.getElementById("Botao").onclick = () => {
-  contador++;
-  let toast = document.getElementById("toast");
-  if (!toast) {
-    toast = document.createElement("div");
-    toast.id = "toast";
-    toast.className = "toast";
-    document.body.appendChild(toast);
-  }
-  toast.textContent = `Você clicou ${contador}`;
-  toast.classList.add("show");
-};
+// Botão "Sim" foge do cursor
+simBtn.addEventListener("mouseover", () => {
+  const largura = window.innerWidth - simBtn.offsetWidth;
+  const altura = window.innerHeight - simBtn.offsetHeight;
+  const novaX = Math.random() * largura;
+  const novaY = Math.random() * altura;
+
+  simBtn.style.left = novaX + "px";
+  simBtn.style.top = novaY + "px";
+});
+
+// Botão "Não" mostra mensagem
+naoBtn.addEventListener("click", () => {
+  feedback.hidden = false;
+  feedback.textContent = "Zoeira professor! kkk";
+});

@@ -1,13 +1,21 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
   <head>
-    <meta charset="UTF-8" />
-    <title>Meu Primeiro Site</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Os alunos estão curtindo Web Design?</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Olá, Mundo!</h1>
-    <button id="Botao">Clique</button>
-    <script src="script.js"></script>
+    <main class="container">
+      <h1 class="title">Você tá curtindo Web Design?</h1>
+
+      <button id="sim" class="btn-sim">Sim</button>
+      <button id="nao" class="btn-nao">Não</button>
+
+      <p id="feedback" aria-live="polite" hidden></p>
+    </main>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
